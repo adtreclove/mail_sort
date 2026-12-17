@@ -1,0 +1,7 @@
+credentials.json
+client_secret*.json
+token.json
+*.db
+*.pdf
+.venv/
+__pycache__/
